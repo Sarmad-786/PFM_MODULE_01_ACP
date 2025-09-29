@@ -1,0 +1,4 @@
+Income  50000.0  Salary  sep salary
+Income  20000.0  Bonus  sep bonus
+Expense  25000.0  Food  grocerry items
+Income  50000.0  Salary  sep salary

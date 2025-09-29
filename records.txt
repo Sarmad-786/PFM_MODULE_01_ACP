@@ -1,0 +1,7 @@
+Income  50000.0  salary  september salary
+Expense  20000.0  food   groccery things
+Expense  10000.0  Rent  rent given
+Income  50000.0  Salary  september salary
+Expense  25000.0  Food  Grocery
+Expense  12000.0  Rent  Rent Spemtember
+Income  50000.0  Salary  october salary
